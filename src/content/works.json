@@ -1,0 +1,44 @@
+[
+	{
+		"slug": "hello-world",
+		"title": "Hello World",
+		"summary": "最初のシンプルな作品カード。",
+		"date": "2025-08-10",
+		"stack": ["Next.js", "TypeScript"]
+	},
+	{
+		"slug": "threejs-preview",
+		"title": "Three.js Preview",
+		"summary": "aaaaa",
+		"date": "2025-08-10",
+		"stack": ["React Three Fiber"]
+	},
+	{
+		"slug": "test1",
+		"title": "test1",
+		"summary": "aaaaa",
+		"date": "2025-08-10",
+		"stack": ["Next.js", "TypeScript"]
+	},
+	{
+		"slug": "test2",
+		"title": "test2",
+		"summary": "R3F を使った3Dプレビューの下準備。",
+		"date": "2025-08-10",
+		"stack": ["React Three Fiber"]
+	},
+	{
+		"slug": "test3",
+		"title": "test3",
+		"summary": "aaaaa",
+		"date": "2025-08-10",
+		"stack": ["Next.js", "TypeScript"]
+	},
+	{
+		"slug": "test4",
+		"title": "test4",
+		"summary": "aaaaa",
+		"date": "2025-08-10",
+		"stack": ["React Three Fiber"]
+	}
+]
